@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="126" viewBox="0 0 1200 126" role="img" aria-label="Open Source Contributions Distribution">
+  <defs>
+    <clipPath id="oclip-dark">
+      <rect width="1200" height="126" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#oclip-dark)">
+    <rect width="1200" height="126" fill="#0f1522"/>
+
+    <g transform="translate(36, 30)">
+      <text x="0" y="0" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.5">MERGED UPSTREAM CONTRIBUTIONS BY ECOSYSTEM</text>
+      <text x="1128" y="0" text-anchor="end" fill="#3ee6c5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">47 MERGED PRs · 15 REPOSITORIES</text>
+
+      <!-- Proportional bar -->
+      <rect x="0" y="18" width="570" height="10" rx="5" fill="#f59e0b"/>
+      <rect x="576" y="18" width="260" height="10" rx="5" fill="#38bdf8"/>
+      <rect x="842" y="18" width="212" height="10" rx="5" fill="#8b7cff"/>
+      <rect x="1060" y="18" width="68" height="10" rx="5" fill="#fb7185"/>
+
+      <!-- Legend row -->
+      <g transform="translate(0, 56)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13">
+        <circle cx="5" cy="-4" r="4.5" fill="#f59e0b"/>
+        <text x="18" y="0" fill="#f1f5f9" font-weight="600">Rust</text>
+        <text x="54" y="0" fill="#94a3b8">24 PRs · sleepytoken, safe-anything, ohmyrust</text>
+
+        <circle cx="388" cy="-4" r="4.5" fill="#38bdf8"/>
+        <text x="401" y="0" fill="#f1f5f9" font-weight="600">Python</text>
+        <text x="453" y="0" fill="#94a3b8">11 PRs · the-harness, nanolize, headroom</text>
+
+        <circle cx="754" cy="-4" r="4.5" fill="#8b7cff"/>
+        <text x="767" y="0" fill="#f1f5f9" font-weight="600">TS / JS</text>
+        <text x="819" y="0" fill="#94a3b8">9 PRs · tear, genoffice, openclaw</text>
+
+        <circle cx="1028" cy="-4" r="4.5" fill="#fb7185"/>
+        <text x="1041" y="0" fill="#f1f5f9" font-weight="600">C++ / Go</text>
+        <text x="1104" y="0" fill="#94a3b8">3</text>
+      </g>
+
+      <text x="0" y="80" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">All PR counts verifiable via GitHub search · focus on runtime correctness, static analysis, CLI/TUI &amp; security</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="125" rx="14" fill="none" stroke="#222d42" stroke-width="1"/>
+</svg>

@@ -1,74 +1,108 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-labelledby="title desc">
-  <title id="title">William Echo — AI Agent Systems &amp; Developer Tooling</title>
-  <desc id="desc">GitHub profile header for William Echo (@qinghuanandejiangshi)</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="272" viewBox="0 0 1200 272" role="img" aria-labelledby="t-dark d-dark">
+  <title id="t-dark">William Echo — AI Agent Systems &amp; Developer Tooling</title>
+  <desc id="d-dark">GitHub profile header for William Echo (@qinghuanandejiangshi)</desc>
   <defs>
     <linearGradient id="bg-dark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0b1018"/>
-      <stop offset="55%" stop-color="#0e1420"/>
-      <stop offset="100%" stop-color="#111528"/>
+      <stop offset="0%" stop-color="#090d14"/>
+      <stop offset="55%" stop-color="#0d121d"/>
+      <stop offset="100%" stop-color="#121629"/>
     </linearGradient>
     <linearGradient id="accent-dark" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#4de2c5"/>
+      <stop offset="0%" stop-color="#3ee6c5"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
       <stop offset="100%" stop-color="#8b7cff"/>
     </linearGradient>
-    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#8b9cc0" stroke-opacity="0.06" stroke-width="1"/>
+    <radialGradient id="glowA-dark" cx="82%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#8b7cff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#8b7cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB-dark" cx="12%" cy="95%" r="36%">
+      <stop offset="0%" stop-color="#3ee6c5" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#3ee6c5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-dark" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#93a5c6" stroke-opacity="0.055" stroke-width="1"/>
     </pattern>
     <clipPath id="clip-dark">
-      <rect width="1200" height="236" rx="16"/>
+      <rect width="1200" height="272" rx="18"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#clip-dark)">
-    <rect width="1200" height="236" fill="url(#bg-dark)"/>
-    <rect width="1200" height="236" fill="url(#grid-dark)"/>
-    <!-- Subtle top accent line -->
-    <rect x="0" y="0" width="1200" height="2.5" fill="url(#accent-dark)" opacity="0.85"/>
+    <rect width="1200" height="272" fill="url(#bg-dark)"/>
+    <rect width="1200" height="272" fill="url(#grid-dark)"/>
+    <rect width="1200" height="272" fill="url(#glowA-dark)"/>
+    <rect width="1200" height="272" fill="url(#glowB-dark)"/>
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#accent-dark)" opacity="0.9"/>
 
-    <!-- Minimal geometric contour on the right -->
-    <g opacity="0.14" stroke="#8b7cff" fill="none" stroke-width="1">
-      <circle cx="1090" cy="118" r="140"/>
-      <circle cx="1090" cy="118" r="96" stroke="#4de2c5"/>
+    <!-- Subtle orbital contour -->
+    <g opacity="0.16" fill="none" stroke-width="1">
+      <circle cx="1060" cy="136" r="168" stroke="#8b7cff"/>
+      <circle cx="1060" cy="136" r="118" stroke="#3ee6c5" stroke-dasharray="4 6"/>
     </g>
 
-    <!-- Left identity block -->
-    <g transform="translate(56, 52)">
+    <!-- Left Editorial Identity -->
+    <g transform="translate(52, 46)">
       <g>
-        <circle cx="5" cy="-4" r="3.5" fill="#4de2c5"/>
-        <text x="18" y="0" fill="#8b98b0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="1.8">WILLIAM ECHO  ·  @QINGHUANANDEJIANGSHI</text>
+        <circle cx="5" cy="-4" r="3.5" fill="#3ee6c5"/>
+        <text x="18" y="0" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.8">WILLIAM ECHO  ·  @QINGHUANANDEJIANGSHI</text>
       </g>
 
-      <text x="0" y="54" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8">AI Agent Systems &amp; Developer Tooling</text>
+      <text x="0" y="54" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-1">AI Agent Systems &amp; Developer Tooling</text>
 
-      <text x="0" y="92" fill="#9fb0c7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">Building lifecycle-aware context infrastructure and open-source agent tooling.</text>
+      <text x="0" y="92" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">Building lifecycle-aware context infrastructure and reliable open-source agent runtimes.</text>
 
-      <!-- Subtle inline metadata strip -->
-      <g transform="translate(0, 134)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
-        <text x="0" y="0" fill="#4de2c5">focus</text>
-        <text x="50" y="0" fill="#c9d5e6">context engineering · mcp · dev tools</text>
+      <!-- Refined tag pills -->
+      <g transform="translate(0, 118)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
+        <rect x="0" y="0" width="166" height="28" rx="14" fill="#0f2a2d" stroke="#3ee6c5" stroke-opacity="0.35"/>
+        <text x="83" y="18" text-anchor="middle" fill="#3ee6c5">CONTEXT ENGINEERING</text>
 
-        <text x="336" y="0" fill="#303c52">|</text>
+        <rect x="178" y="0" width="142" height="28" rx="14" fill="#1c1a3a" stroke="#8b7cff" stroke-opacity="0.35"/>
+        <text x="249" y="18" text-anchor="middle" fill="#8b7cff">AGENT RUNTIMES</text>
 
-        <text x="366" y="0" fill="#8b7cff">stack</text>
-        <text x="416" y="0" fill="#c9d5e6">python · rust · typescript · c++</text>
+        <rect x="332" y="0" width="150" height="28" rx="14" fill="#131c2e" stroke="#26344d"/>
+        <text x="407" y="18" text-anchor="middle" fill="#cbd5e1">STATIC ANALYSIS</text>
+      </g>
+
+      <!-- Bottom metadata line -->
+      <g transform="translate(0, 182)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+        <text x="0" y="0" fill="#64748b">stack</text>
+        <text x="52" y="0" fill="#f1f5f9">Python · Rust · TypeScript · C++</text>
+        <text x="304" y="0" fill="#222d42">|</text>
+        <text x="322" y="0" fill="#64748b">web</text>
+        <text x="358" y="0" fill="#3ee6c5">qinghuanandejiangshi.github.io</text>
       </g>
     </g>
 
-    <!-- Right minimal spec card -->
-    <g transform="translate(868, 44)">
-      <rect width="276" height="148" rx="12" fill="#0d131f" fill-opacity="0.82" stroke="#243045" stroke-width="1"/>
-      <text x="20" y="30" fill="#6f809c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.4">OPEN SOURCE SNAPSHOT</text>
-      <line x1="20" y1="42" x2="256" y2="42" stroke="#1e293b" stroke-width="1"/>
+    <!-- Right Bento Telemetry Card -->
+    <g transform="translate(848, 38)">
+      <rect width="300" height="196" rx="14" fill="#0f1522" fill-opacity="0.92" stroke="#222d42" stroke-width="1"/>
+      <text x="22" y="30" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.6">ENGINEERING TELEMETRY</text>
+      <circle cx="274" cy="26" r="3.5" fill="#3ee6c5"/>
+      <line x1="22" y1="42" x2="278" y2="42" stroke="#1b2436" stroke-width="1"/>
 
-      <text x="20" y="72" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="24" font-weight="700">47</text>
-      <text x="64" y="72" fill="#8b98b0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13">merged PRs</text>
+      <!-- Two-column numbers -->
+      <text x="22" y="78" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">47</text>
+      <text x="22" y="96" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12">Merged PRs</text>
 
-      <text x="20" y="102" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="24" font-weight="700">15</text>
-      <text x="64" y="102" fill="#8b98b0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13">upstream repositories</text>
+      <line x1="150" y1="54" x2="150" y2="100" stroke="#1b2436" stroke-width="1"/>
 
-      <text x="20" y="130" fill="#4de2c5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Pluto Technology Co., Ltd</text>
+      <text x="168" y="78" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">15</text>
+      <text x="168" y="96" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12">Upstream Repos</text>
+
+      <line x1="22" y1="114" x2="278" y2="114" stroke="#1b2436" stroke-width="1"/>
+
+      <!-- Mini stacked language bar -->
+      <rect x="22" y="128" width="131" height="6" rx="3" fill="#f59e0b"/>
+      <rect x="156" y="128" width="60" height="6" rx="3" fill="#38bdf8"/>
+      <rect x="219" y="128" width="44" height="6" rx="3" fill="#8b7cff"/>
+      <rect x="266" y="128" width="12" height="6" rx="3" fill="#fb7185"/>
+
+      <text x="22" y="152" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Rust 51% · Py 23% · TS 19% · C++/Go 7%</text>
+
+      <text x="22" y="178" fill="#3ee6c5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Pluto Technology Co., Ltd</text>
     </g>
   </g>
 
-  <rect x="0.5" y="0.5" width="1199" height="235" rx="16" fill="none" stroke="#232d40" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1199" height="271" rx="18" fill="none" stroke="#222d42" stroke-width="1"/>
 </svg>
