@@ -18,22 +18,22 @@
       <rect x="1060" y="18" width="68" height="10" rx="5" fill="#e11d48"/>
 
       <!-- Legend row -->
-      <g transform="translate(0, 56)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13">
+      <g transform="translate(0, 56)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5">
         <circle cx="5" cy="-4" r="4.5" fill="#d97706"/>
-        <text x="18" y="0" fill="#0f172a" font-weight="600">Rust</text>
-        <text x="54" y="0" fill="#475569">24 PRs · sleepytoken, safe-anything, ohmyrust</text>
+        <text x="17" y="0" fill="#0f172a" font-weight="600">Rust</text>
+        <text x="51" y="0" fill="#475569">24 PRs · sleepytoken, safe-anything, ohmyrust</text>
 
-        <circle cx="388" cy="-4" r="4.5" fill="#0284c7"/>
-        <text x="401" y="0" fill="#0f172a" font-weight="600">Python</text>
-        <text x="453" y="0" fill="#475569">11 PRs · the-harness, nanolize, headroom</text>
+        <circle cx="376" cy="-4" r="4.5" fill="#0284c7"/>
+        <text x="388" y="0" fill="#0f172a" font-weight="600">Python</text>
+        <text x="438" y="0" fill="#475569">11 PRs · the-harness, nanolize, headroom</text>
 
-        <circle cx="754" cy="-4" r="4.5" fill="#6366f1"/>
-        <text x="767" y="0" fill="#0f172a" font-weight="600">TS / JS</text>
-        <text x="819" y="0" fill="#475569">9 PRs · tear, genoffice, openclaw</text>
+        <circle cx="722" cy="-4" r="4.5" fill="#6366f1"/>
+        <text x="734" y="0" fill="#0f172a" font-weight="600">TS / JS</text>
+        <text x="784" y="0" fill="#475569">9 PRs · tear, genoffice, openclaw</text>
 
-        <circle cx="1028" cy="-4" r="4.5" fill="#e11d48"/>
-        <text x="1041" y="0" fill="#0f172a" font-weight="600">C++ / Go</text>
-        <text x="1104" y="0" fill="#475569">3</text>
+        <circle cx="1014" cy="-4" r="4.5" fill="#e11d48"/>
+        <text x="1026" y="0" fill="#0f172a" font-weight="600">C++ / Go</text>
+        <text x="1088" y="0" fill="#475569">3 PRs</text>
       </g>
 
       <text x="0" y="80" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">All PR counts verifiable via GitHub search · focus on runtime correctness, static analysis, CLI/TUI &amp; security</text>
