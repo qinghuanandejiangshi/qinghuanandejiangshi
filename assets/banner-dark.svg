@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-labelledby="title desc">
+  <title id="title">William Echo — AI Agent Systems &amp; Developer Tooling</title>
+  <desc id="desc">GitHub profile header for William Echo (@qinghuanandejiangshi)</desc>
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1018"/>
+      <stop offset="55%" stop-color="#0e1420"/>
+      <stop offset="100%" stop-color="#111528"/>
+    </linearGradient>
+    <linearGradient id="accent-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4de2c5"/>
+      <stop offset="100%" stop-color="#8b7cff"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#8b9cc0" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip-dark">
+      <rect width="1200" height="236" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-dark)">
+    <rect width="1200" height="236" fill="url(#bg-dark)"/>
+    <rect width="1200" height="236" fill="url(#grid-dark)"/>
+    <!-- Subtle top accent line -->
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#accent-dark)" opacity="0.85"/>
+
+    <!-- Minimal geometric contour on the right -->
+    <g opacity="0.14" stroke="#8b7cff" fill="none" stroke-width="1">
+      <circle cx="1090" cy="118" r="140"/>
+      <circle cx="1090" cy="118" r="96" stroke="#4de2c5"/>
+    </g>
+
+    <!-- Left identity block -->
+    <g transform="translate(56, 52)">
+      <g>
+        <circle cx="5" cy="-4" r="3.5" fill="#4de2c5"/>
+        <text x="18" y="0" fill="#8b98b0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="1.8">WILLIAM ECHO  ·  @QINGHUANANDEJIANGSHI</text>
+      </g>
+
+      <text x="0" y="54" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8">AI Agent Systems &amp; Developer Tooling</text>
+
+      <text x="0" y="92" fill="#9fb0c7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">Building lifecycle-aware context infrastructure and open-source agent tooling.</text>
+
+      <!-- Subtle inline metadata strip -->
+      <g transform="translate(0, 134)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+        <text x="0" y="0" fill="#4de2c5">focus</text>
+        <text x="50" y="0" fill="#c9d5e6">context engineering · mcp · dev tools</text>
+
+        <text x="336" y="0" fill="#303c52">|</text>
+
+        <text x="366" y="0" fill="#8b7cff">stack</text>
+        <text x="416" y="0" fill="#c9d5e6">python · rust · typescript · c++</text>
+      </g>
+    </g>
+
+    <!-- Right minimal spec card -->
+    <g transform="translate(868, 44)">
+      <rect width="276" height="148" rx="12" fill="#0d131f" fill-opacity="0.82" stroke="#243045" stroke-width="1"/>
+      <text x="20" y="30" fill="#6f809c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.4">OPEN SOURCE SNAPSHOT</text>
+      <line x1="20" y1="42" x2="256" y2="42" stroke="#1e293b" stroke-width="1"/>
+
+      <text x="20" y="72" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="24" font-weight="700">47</text>
+      <text x="64" y="72" fill="#8b98b0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13">merged PRs</text>
+
+      <text x="20" y="102" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="24" font-weight="700">15</text>
+      <text x="64" y="102" fill="#8b98b0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13">upstream repositories</text>
+
+      <text x="20" y="130" fill="#4de2c5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Pluto Technology Co., Ltd</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="235" rx="16" fill="none" stroke="#232d40" stroke-width="1"/>
+</svg>
