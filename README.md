@@ -9,6 +9,8 @@
 <p align="center">
   <a href="https://qinghuanandejiangshi.github.io"><strong>Website</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/qinghuanandejiangshi/webfossil"><strong>WebFossil</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://github.com/qinghuanandejiangshi/CtxTTL-OSS"><strong>CtxTTL-OSS</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://github.com/pulls?q=is%3Apr+author%3Aqinghuanandejiangshi+is%3Amerged"><strong>47 Merged PRs</strong></a>
@@ -18,12 +20,22 @@
 
 <br />
 
-Engineer at **Pluto Technology Co., Ltd**, building **LLM agent infrastructure**, **context engineering**, and **developer tooling** across Python, Rust, TypeScript, and C++.
-<br /><sub>专注于 AI Agent 基础设施、上下文状态治理与开发者工具链建设。</sub>
+Engineer at **Pluto Technology Co., Ltd**, building **deterministic compilers for LLM agents** — turning live web workflows ([WebFossil](https://github.com/qinghuanandejiangshi/webfossil)) and long-running state ([CtxTTL-OSS](https://github.com/qinghuanandejiangshi/CtxTTL-OSS)) into fast, bounded, zero-ambiguity primitives.
+<br /><sub>专注于 AI Agent 确定性基础设施：浏览器技能编译、上下文状态治理与开发者工具链。</sub>
 
 ---
 
-### Selected Projects
+### Flagship Projects
+
+<a href="https://github.com/qinghuanandejiangshi/webfossil">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-webfossil-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/card-webfossil-light.svg" />
+    <img alt="WebFossil — Compile any logged-in Chrome tab into a deterministic $0-token skill" src="./assets/card-webfossil-light.svg" width="100%" />
+  </picture>
+</a>
+
+<br />
 
 <a href="https://github.com/qinghuanandejiangshi/CtxTTL-OSS">
   <picture>
@@ -33,22 +45,7 @@ Engineer at **Pluto Technology Co., Ltd**, building **LLM agent infrastructure**
   </picture>
 </a>
 
-<p align="center">
-  <a href="https://github.com/qinghuanandejiangshi/Hermes-one-clink">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-hermes-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-hermes-light.svg" />
-      <img alt="Hermes-one-clink — Windows one-click installer for Hermes Agent" src="./assets/card-hermes-light.svg" width="49.2%" />
-    </picture>
-  </a>
-  <a href="https://github.com/qinghuanandejiangshi/StatEase">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-statease-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-statease-light.svg" />
-      <img alt="StatEase — No-code desktop statistical analysis workbench" src="./assets/card-statease-light.svg" width="49.2%" />
-    </picture>
-  </a>
-</p>
+<sub>Earlier utilities: <a href="https://github.com/qinghuanandejiangshi/StatEase">StatEase</a> (no-code statistical desktop workbench) · <a href="https://github.com/qinghuanandejiangshi/Hermes-one-clink">Hermes-one-clink</a> (Windows installer for Hermes Agent).</sub>
 
 ---
 
@@ -83,7 +80,7 @@ Engineer at **Pluto Technology Co., Ltd**, building **LLM agent infrastructure**
 
 <p align="center">
   <sub>
-    More projects, interactive contribution filter &amp; architecture notes at
+    Interactive benchmarks, project architecture &amp; contribution filter at
     <a href="https://qinghuanandejiangshi.github.io"><strong>qinghuanandejiangshi.github.io</strong></a>
   </sub>
 </p>

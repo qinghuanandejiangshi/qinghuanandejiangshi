@@ -11,13 +11,11 @@
       <text x="0" y="0" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.5">MERGED UPSTREAM CONTRIBUTIONS BY ECOSYSTEM</text>
       <text x="1128" y="0" text-anchor="end" fill="#0d9488" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">47 MERGED PRs · 15 REPOSITORIES</text>
 
-      <!-- Proportional bar -->
       <rect x="0" y="18" width="570" height="10" rx="5" fill="#d97706"/>
       <rect x="576" y="18" width="260" height="10" rx="5" fill="#0284c7"/>
       <rect x="842" y="18" width="212" height="10" rx="5" fill="#6366f1"/>
       <rect x="1060" y="18" width="68" height="10" rx="5" fill="#e11d48"/>
 
-      <!-- Legend row -->
       <g transform="translate(0, 56)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5">
         <circle cx="5" cy="-4" r="4.5" fill="#d97706"/>
         <text x="17" y="0" fill="#0f172a" font-weight="600">Rust</text>
